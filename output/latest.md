@@ -1,54 +1,54 @@
 # Latest stack ranking
 
-Generated: 2026-12-11 10:59 UTC
+Generated: 2026-12-12 11:18 UTC
 
 Market regime: **DEFENSIVE** — market score **0/20**.
-SPY: close 703.50 | EMA8 722.16 | EMA21 730.30 | EMA50 742.25
+SPY: close 705.29 | EMA8 718.41 | EMA21 728.02 | EMA50 740.80
 
 ## Ranked candidates
 
 |   rank | ticker   | theme               | action    |   total_score |   price |   trigger |    stop |   target_2r |   volume_ratio |
 |-------:|:---------|:--------------------|:----------|--------------:|--------:|----------:|--------:|------------:|---------------:|
-|      1 | REGN     | biotech             | DEFENSIVE |         51.36 | 1035.6  |   1069.07 | 1015.09 |     1177.02 |           0.83 |
-|      2 | GD       | aerospace_space     | DEFENSIVE |         51.24 |  377.08 |    382.84 |  369.06 |      410.4  |           1.16 |
-|      3 | LMT      | aerospace_space     | DEFENSIVE |         51.12 |  618.35 |    629.39 |  603.11 |      681.94 |           0.67 |
-|      4 | AVAV     | aerospace_space     | DEFENSIVE |         46.74 |  139.84 |    142.44 |  123.94 |      179.44 |           1.59 |
-|      5 | APP      | ai_software         | DEFENSIVE |         44.95 |  438.37 |    444.97 |  393.62 |      547.68 |           1.28 |
-|      6 | PANW     | cyber_security      | DEFENSIVE |         44.29 |  439.12 |    481.72 |  426.81 |      591.54 |           0.7  |
-|      7 | RTX      | aerospace_space     | DEFENSIVE |         44.09 |  204.72 |    209.98 |  202.31 |      225.33 |           0.96 |
-|      8 | NOC      | aerospace_space     | DEFENSIVE |         41.51 |  573.97 |    596.63 |  571.45 |      646.98 |           1.04 |
-|      9 | ZS       | cyber_security      | DEFENSIVE |         41.31 |  262.33 |    309.89 |  267.83 |      394.02 |           0.48 |
-|     10 | FTNT     | cyber_security      | DEFENSIVE |         40.32 |  171.39 |    186.56 |  165.99 |      227.68 |           1.05 |
-|     11 | META     | internet_consumer   | DEFENSIVE |         37.61 |  649.34 |    669.97 |  634.95 |      740    |           1.01 |
-|     12 | CVX      | energy              | DEFENSIVE |         36.97 |  210.08 |    218.44 |  212.55 |      230.21 |           1.01 |
-|     13 | VRTX     | biotech             | DEFENSIVE |         35.11 |  524.58 |    572.32 |  536.52 |      643.93 |           0.72 |
-|     14 | FANG     | energy              | DEFENSIVE |         34.19 |  180.5  |    192.43 |  183.34 |      210.62 |           1.31 |
-|     15 | OKTA     | cyber_security      | DEFENSIVE |         33.9  |  196.28 |    245.23 |  207.26 |      321.18 |           1.05 |
-|     16 | ALNY     | biotech             | DEFENSIVE |         33.55 |  173.52 |    184.21 |  171.23 |      210.18 |           0.84 |
-|     17 | PLTR     | ai_software         | DEFENSIVE |         33.1  |  180.87 |    189.54 |  175.4  |      217.81 |           0.9  |
-|     18 | XOM      | energy              | DEFENSIVE |         33.09 |  161.01 |    170.8  |  164.97 |      182.48 |           0.82 |
-|     19 | COP      | energy              | DEFENSIVE |         32.97 |  135.2  |    143.69 |  137.46 |      156.17 |           0.93 |
-|     20 | MRNA     | biotech             | DEFENSIVE |         32.47 |  238.7  |    271.66 |  236.79 |      341.4  |           0.53 |
-|     21 | CRWD     | cyber_security      | DEFENSIVE |         32.23 |  234.57 |    278.65 |  243.24 |      349.47 |           0.7  |
-|     22 | HWM      | aerospace_space     | DEFENSIVE |         32.06 |  222.01 |    234.74 |  221.99 |      260.26 |           0.95 |
-|     23 | NET      | ai_software         | DEFENSIVE |         30.6  |  330.87 |    389.39 |  338.38 |      491.42 |           1.36 |
-|     24 | AMZN     | internet_consumer   | DEFENSIVE |         30.22 |  249.89 |    275.14 |  256.86 |      311.72 |           0.82 |
-|     25 | ROK      | robotics_automation | DEFENSIVE |         28.42 |  384.37 |    413.92 |  397.18 |      447.39 |           1.78 |
-|     26 | CRSP     | biotech             | DEFENSIVE |         27.21 |   44.62 |     47.99 |   45.29 |       53.38 |           0.72 |
-|     27 | VST      | nuclear_power       | DEFENSIVE |         26.6  |  131.62 |    137.29 |  130.46 |      150.94 |           1.23 |
-|     28 | HAL      | energy              | DEFENSIVE |         26.15 |   30.23 |     33.65 |   31.78 |       37.39 |           1.2  |
-|     29 | JPM      | financials_fintech  | DEFENSIVE |         25.67 |  303.18 |    347.55 |  332.23 |      378.19 |           1.27 |
-|     30 | IBKR     | financials_fintech  | DEFENSIVE |         24.69 |   77.33 |     83.7  |   77.43 |       96.26 |           1.27 |
-|     31 | SLB      | energy              | DEFENSIVE |         24.26 |   46.58 |     51.43 |   48.63 |       57.05 |           1.17 |
-|     32 | NFLX     | internet_consumer   | DEFENSIVE |         24.2  |   59.99 |     64.62 |   60.78 |       72.31 |           0.96 |
-|     33 | DASH     | internet_consumer   | DEFENSIVE |         22.78 |  166.38 |    181.95 |  171.75 |      202.35 |           0.84 |
-|     34 | GOOGL    | internet_consumer   | DEFENSIVE |         22.32 |  271.98 |    305.04 |  286.79 |      341.55 |           0.94 |
-|     35 | UBER     | internet_consumer   | DEFENSIVE |         22.32 |   60.55 |     71.16 |   66.68 |       80.13 |           1.19 |
-|     36 | MELI     | internet_consumer   | DEFENSIVE |         22.16 | 1420    |   1561.42 | 1498.65 |     1686.96 |           0.82 |
-|     37 | AVGO     | semiconductors      | DEFENSIVE |         21.44 |  322.66 |    370.19 |  331.48 |      447.61 |           1.81 |
-|     38 | MSFT     | ai_software         | DEFENSIVE |         21.02 |  441.6  |    534.26 |  500.81 |      601.16 |           0.95 |
-|     39 | RKLB     | aerospace_space     | DEFENSIVE |         20.6  |   56.67 |     68.33 |   59.62 |       85.75 |           0.86 |
-|     40 | SNOW     | ai_software         | DEFENSIVE |         20.48 |  279.39 |    310.5  |  288.35 |      354.8  |           1.19 |
+|      1 | META     | internet_consumer   | DEFENSIVE |         56.74 |  687.34 |    674.09 |  639.72 |      782.59 |           1.46 |
+|      2 | HWM      | aerospace_space     | DEFENSIVE |         52.04 |  234.27 |    234.74 |  223.1  |      258.02 |           1.31 |
+|      3 | RTX      | aerospace_space     | DEFENSIVE |         51.81 |  206.04 |    209.98 |  202.8  |      224.34 |           1.11 |
+|      4 | REGN     | biotech             | DEFENSIVE |         50.83 | 1041.1  |   1069.07 | 1016.13 |     1174.94 |           0.78 |
+|      5 | GD       | aerospace_space     | DEFENSIVE |         47.64 |  372.24 |    382.84 |  369.8  |      408.92 |           1.21 |
+|      6 | PANW     | cyber_security      | DEFENSIVE |         44.49 |  439.82 |    481.72 |  426.72 |      591.72 |           0.85 |
+|      7 | LMT      | aerospace_space     | DEFENSIVE |         44.19 |  610.34 |    629.39 |  603.77 |      680.62 |           0.78 |
+|      8 | ZS       | cyber_security      | DEFENSIVE |         41.02 |  257.98 |    309.89 |  268.11 |      393.45 |           0.57 |
+|      9 | FTNT     | cyber_security      | DEFENSIVE |         40.98 |  173.11 |    186.56 |  165.36 |      228.95 |           1.12 |
+|     10 | NFLX     | internet_consumer   | DEFENSIVE |         39.65 |   61.89 |     64.36 |   60.68 |       71.73 |           1.57 |
+|     11 | NOC      | aerospace_space     | DEFENSIVE |         38.27 |  568.49 |    596.63 |  572.38 |      645.12 |           0.97 |
+|     12 | VRTX     | biotech             | DEFENSIVE |         34.41 |  521.38 |    572.32 |  535.14 |      646.69 |           0.66 |
+|     13 | AMZN     | internet_consumer   | DEFENSIVE |         33.07 |  252.39 |    274.27 |  257.22 |      308.37 |           0.84 |
+|     14 | MRNA     | biotech             | DEFENSIVE |         32.68 |  235.11 |    271.66 |  237.61 |      339.76 |           1.16 |
+|     15 | OKTA     | cyber_security      | DEFENSIVE |         32.47 |  195.5  |    245.23 |  208.55 |      318.61 |           0.99 |
+|     16 | UBER     | internet_consumer   | DEFENSIVE |         31.62 |   60.37 |     70.96 |   67    |       78.89 |           1.62 |
+|     17 | AVAV     | aerospace_space     | DEFENSIVE |         31.32 |  135.82 |    147.75 |  129.89 |      183.46 |           1.11 |
+|     18 | AVGO     | semiconductors      | DEFENSIVE |         31.2  |  350.8  |    370.19 |  333.63 |      443.3  |           1.84 |
+|     19 | CRWD     | cyber_security      | DEFENSIVE |         31.15 |  231.4  |    278.65 |  244.15 |      347.64 |           0.75 |
+|     20 | APP      | ai_software         | DEFENSIVE |         31.01 |  448.53 |    455.25 |  401.35 |      563.06 |           0.99 |
+|     21 | DASH     | internet_consumer   | DEFENSIVE |         31.01 |  172.37 |    181.95 |  171.81 |      202.24 |           0.65 |
+|     22 | ROK      | robotics_automation | DEFENSIVE |         28.98 |  386.16 |    410.93 |  396.18 |      440.42 |           1.21 |
+|     23 | ALNY     | biotech             | DEFENSIVE |         28.61 |  170.96 |    184.21 |  171.21 |      210.23 |           1.09 |
+|     24 | COP      | energy              | DEFENSIVE |         27.99 |  128.37 |    143.69 |  136.83 |      157.42 |           1.5  |
+|     25 | MELI     | internet_consumer   | DEFENSIVE |         26.97 | 1456.27 |   1561.42 | 1494.8  |     1694.67 |           0.68 |
+|     26 | CVX      | energy              | DEFENSIVE |         25.72 |  198.47 |    218.44 |  211.27 |      232.77 |           1.38 |
+|     27 | CRSP     | biotech             | DEFENSIVE |         25.68 |   42.98 |     47.99 |   45.08 |       53.8  |           0.61 |
+|     28 | XOM      | energy              | DEFENSIVE |         25.32 |  152.54 |    170.8  |  164.13 |      184.14 |           1.36 |
+|     29 | FANG     | energy              | DEFENSIVE |         25.29 |  170.04 |    192.43 |  182.55 |      212.2  |           2.13 |
+|     30 | ISRG     | robotics_automation | DEFENSIVE |         25.27 |  402.67 |    451.71 |  423.78 |      507.57 |           1.41 |
+|     31 | IBKR     | financials_fintech  | DEFENSIVE |         25.25 |   77.12 |     83.01 |   77.4  |       94.22 |           1.32 |
+|     32 | GOOGL    | internet_consumer   | DEFENSIVE |         23.65 |  268.85 |    305.04 |  285.16 |      344.81 |           1.2  |
+|     33 | JPM      | financials_fintech  | DEFENSIVE |         22.49 |  302.9  |    347.55 |  333.02 |      376.61 |           1.09 |
+|     34 | GS       | financials_fintech  | DEFENSIVE |         20.38 |  792.53 |    926.44 |  876.07 |     1027.19 |           1.13 |
+|     35 | SYM      | robotics_automation | DEFENSIVE |         19.53 |   31.48 |     43.12 |   37.6  |       54.17 |           3.01 |
+|     36 | RKLB     | aerospace_space     | DEFENSIVE |         18.94 |   55.84 |     66.77 |   58.43 |       83.44 |           0.8  |
+|     37 | HAL      | energy              | DEFENSIVE |         18.81 |   27.82 |     33.65 |   31.58 |       37.79 |           2.02 |
+|     38 | MS       | financials_fintech  | DEFENSIVE |         18.63 |  162.16 |    192.2  |  182.3  |      212.01 |           1.15 |
+|     39 | PLTR     | ai_software         | DEFENSIVE |         18.16 |  179.83 |    192.41 |  175.81 |      225.62 |           0.92 |
+|     40 | SLB      | energy              | DEFENSIVE |         17.79 |   44.11 |     51.43 |   48.29 |       57.73 |           1.48 |
 
 ## Signal meaning
 
