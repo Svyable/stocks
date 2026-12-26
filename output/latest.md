@@ -1,54 +1,54 @@
 # Latest stack ranking
 
-Generated: 2026-12-25 01:30 UTC
+Generated: 2026-12-26 01:27 UTC
 
 Market regime: **NEUTRAL** — market score **10/20**.
-SPY: close 734.44 | EMA8 721.99 | EMA21 721.48 | EMA50 732.20
+SPY: close 740.23 | EMA8 726.04 | EMA21 723.18 | EMA50 732.52
 
 ## Ranked candidates
 
 |   rank | ticker   | theme               | action    |   total_score |   price |   trigger |    stop |   target_2r |   volume_ratio |
 |-------:|:---------|:--------------------|:----------|--------------:|--------:|----------:|--------:|------------:|---------------:|
-|      1 | FTNT     | cyber_security      | WATCH     |         69.91 |  199.41 |    197.6  |  176.68 |      239.43 |           0.52 |
-|      2 | PANW     | cyber_security      | WATCH     |         67.86 |  496.6  |    504    |  458.54 |      594.92 |           0.5  |
-|      3 | HWM      | aerospace_space     | NO_ACTION |         64.14 |  247.61 |    247.06 |  233.42 |      274.33 |           0.58 |
-|      4 | GD       | aerospace_space     | NO_ACTION |         62.82 |  379.17 |    382.84 |  369.21 |      410.11 |           0.54 |
-|      5 | RTX      | aerospace_space     | NO_ACTION |         61.83 |  209.39 |    209.98 |  202.12 |      225.69 |           0.68 |
-|      6 | AMZN     | internet_consumer   | NO_ACTION |         61.75 |  273.24 |    273.29 |  260.37 |      299.13 |           0.54 |
-|      7 | LMT      | aerospace_space     | NO_ACTION |         61.68 |  620.56 |    629.39 |  603.55 |      681.06 |           0.54 |
-|      8 | NET      | ai_software         | NO_ACTION |         57.65 |  395.37 |    398.4  |  350.63 |      493.93 |           0.3  |
-|      9 | ZS       | cyber_security      | NO_ACTION |         56.31 |  287.24 |    309.89 |  280.14 |      369.39 |           0.33 |
-|     10 | BWXT     | nuclear_power       | NO_ACTION |         55.95 |  141.3  |    140.92 |  132.4  |      157.97 |           0.77 |
-|     11 | META     | internet_consumer   | NO_ACTION |         55.83 |  730.22 |    736.62 |  686.46 |      836.92 |           0.55 |
-|     12 | PLTR     | ai_software         | NO_ACTION |         55.56 |  207.83 |    211.18 |  194.89 |      243.76 |           0.92 |
-|     13 | APP      | ai_software         | NO_ACTION |         55.1  |  496.49 |    504.16 |  452.82 |      606.85 |           0.69 |
-|     14 | NFLX     | internet_consumer   | NO_ACTION |         54.44 |   64.75 |     64.3  |   61.26 |       70.4  |           0.84 |
-|     15 | OKTA     | cyber_security      | NO_ACTION |         53.29 |  231.07 |    245.23 |  217.59 |      300.53 |           0.5  |
-|     16 | CRWD     | cyber_security      | NO_ACTION |         51.12 |  257.07 |    278.65 |  251.36 |      333.22 |           0.47 |
-|     17 | REGN     | biotech             | NO_ACTION |         51.05 | 1043.34 |   1069.07 | 1020.97 |     1165.26 |           0.43 |
-|     18 | NOC      | aerospace_space     | NO_ACTION |         50.39 |  578.61 |    596.63 |  568.69 |      652.5  |           0.5  |
-|     19 | AVGO     | semiconductors      | NO_ACTION |         48.89 |  399.65 |    403.4  |  364.99 |      480.22 |           0.52 |
-|     20 | VST      | nuclear_power       | NO_ACTION |         48.75 |  147.92 |    149.93 |  137.9  |      173.98 |           0.65 |
-|     21 | CEG      | nuclear_power       | NO_ACTION |         47.78 |  281.66 |    283.61 |  262.73 |      325.39 |           0.58 |
-|     22 | ISRG     | robotics_automation | NO_ACTION |         45.94 |  436    |    436.52 |  420.6  |      468.34 |           0.92 |
-|     23 | ROK      | robotics_automation | NO_ACTION |         45.69 |  402.88 |    410.41 |  393.93 |      443.37 |           0.6  |
-|     24 | IBKR     | financials_fintech  | NO_ACTION |         45.02 |   82.13 |     83.82 |   78.92 |       93.63 |           0.52 |
-|     25 | AVAV     | aerospace_space     | NO_ACTION |         43.6  |  137.47 |    147.75 |  128.15 |      186.94 |           0.41 |
-|     26 | COP      | energy              | NO_ACTION |         39.85 |  135.37 |    142.94 |  136.37 |      156.09 |           0.55 |
-|     27 | MRNA     | biotech             | NO_ACTION |         35.91 |  252.12 |    282.78 |  244.48 |      359.4  |           0.52 |
-|     28 | TEM      | ai_software         | NO_ACTION |         35.25 |   67.18 |     73.28 |   64.98 |       89.88 |           0.59 |
-|     29 | ORCL     | ai_software         | NO_ACTION |         34.07 |  117.82 |    126.13 |  113.69 |      151    |           0.33 |
-|     30 | AMD      | semiconductors      | NO_ACTION |         29.77 |  487.62 |    516.16 |  466.28 |      615.9  |           0.59 |
-|     31 | DASH     | internet_consumer   | DEFENSIVE |         42.78 |  174.54 |    181.95 |  171.97 |      201.92 |           0.45 |
-|     32 | CVX      | energy              | DEFENSIVE |         40.23 |  208.5  |    218.05 |  209.64 |      234.87 |           0.57 |
-|     33 | HOOD     | financials_fintech  | DEFENSIVE |         39.71 |   75.76 |     75.95 |   72.28 |       83.28 |           0.62 |
-|     34 | XOM      | energy              | DEFENSIVE |         39.34 |  159.18 |    166.2  |  159.44 |      179.72 |           0.59 |
-|     35 | GOOGL    | internet_consumer   | DEFENSIVE |         39.24 |  289.42 |    301.75 |  284.54 |      336.18 |           0.56 |
-|     36 | MELI     | internet_consumer   | DEFENSIVE |         38.97 | 1517.36 |   1561.42 | 1479.14 |     1725.98 |           0.5  |
-|     37 | CCJ      | nuclear_power       | DEFENSIVE |         38.7  |   67.7  |     69.85 |   66.37 |       76.8  |           0.71 |
-|     38 | SNOW     | ai_software         | DEFENSIVE |         38.67 |  292.95 |    310.55 |  287.95 |      355.75 |           0.26 |
-|     39 | RKLB     | aerospace_space     | DEFENSIVE |         37.26 |   57.4  |     65.24 |   57.02 |       81.66 |           0.83 |
-|     40 | DDOG     | ai_software         | DEFENSIVE |         36.98 |  195.2  |    208.76 |  189.21 |      247.85 |           0.35 |
+|      1 | FTNT     | cyber_security      | WATCH     |         69.79 |  202.14 |    201.05 |  181.51 |      240.14 |           0.34 |
+|      2 | PANW     | cyber_security      | WATCH     |         67.98 |  500.95 |    504    |  459.77 |      592.47 |           0.35 |
+|      3 | RTX      | aerospace_space     | NO_ACTION |         64.33 |  211.38 |    210    |  202.96 |      224.07 |           0.43 |
+|      4 | HWM      | aerospace_space     | NO_ACTION |         63.63 |  249.84 |    248.42 |  234.82 |      275.62 |           0.26 |
+|      5 | AMZN     | internet_consumer   | NO_ACTION |         61.43 |  274.21 |    273.77 |  261.52 |      298.28 |           0.35 |
+|      6 | APP      | ai_software         | NO_ACTION |         60.99 |  505.65 |    504.16 |  455.34 |      601.8  |           0.39 |
+|      7 | GD       | aerospace_space     | NO_ACTION |         60.95 |  381.32 |    382.84 |  369.94 |      408.66 |           0.38 |
+|      8 | LMT      | aerospace_space     | NO_ACTION |         60.22 |  624.79 |    629.39 |  605.2  |      677.77 |           0.2  |
+|      9 | NET      | ai_software         | NO_ACTION |         59.21 |  396.92 |    398.4  |  354.84 |      485.51 |           0.19 |
+|     10 | ZS       | cyber_security      | NO_ACTION |         56.96 |  289.42 |    309.89 |  281.24 |      367.2  |           0.23 |
+|     11 | PLTR     | ai_software         | NO_ACTION |         56.38 |  208.16 |    211.18 |  195.6  |      242.34 |           0.4  |
+|     12 | META     | internet_consumer   | NO_ACTION |         56.33 |  736.89 |    737.74 |  689.54 |      834.13 |           0.38 |
+|     13 | REGN     | biotech             | NO_ACTION |         54.7  | 1049.51 |   1069.07 | 1022.34 |     1162.52 |           0.33 |
+|     14 | NFLX     | internet_consumer   | NO_ACTION |         53.58 |   65.59 |     64.97 |   61.65 |       71.62 |           0.46 |
+|     15 | CRWD     | cyber_security      | NO_ACTION |         52.01 |  259.64 |    278.65 |  252.31 |      331.33 |           0.3  |
+|     16 | OKTA     | cyber_security      | NO_ACTION |         51.42 |  230.47 |    245.23 |  218.79 |      298.13 |           0.26 |
+|     17 | BWXT     | nuclear_power       | NO_ACTION |         51.37 |  141.05 |    141.85 |  133.43 |      158.69 |           0.28 |
+|     18 | ISRG     | robotics_automation | NO_ACTION |         50.26 |  438.28 |    437.28 |  422.21 |      467.41 |           0.33 |
+|     19 | NOC      | aerospace_space     | NO_ACTION |         50.13 |  582.24 |    596.63 |  569.55 |      650.78 |           0.25 |
+|     20 | CEG      | nuclear_power       | NO_ACTION |         48.7  |  280.65 |    283.81 |  264.83 |      321.77 |           0.25 |
+|     21 | IBKR     | financials_fintech  | NO_ACTION |         47.48 |   82.87 |     83.82 |   79.28 |       92.91 |           0.36 |
+|     22 | ROK      | robotics_automation | NO_ACTION |         45.16 |  404.33 |    410.41 |  394.87 |      441.48 |           0.21 |
+|     23 | VST      | nuclear_power       | NO_ACTION |         44.36 |  148.74 |    151.88 |  140.28 |      175.09 |           0.27 |
+|     24 | SNOW     | ai_software         | NO_ACTION |         43.54 |  298.45 |    310.55 |  288.9  |      353.84 |           0.19 |
+|     25 | DASH     | internet_consumer   | NO_ACTION |         43.32 |  177.34 |    181.95 |  172.46 |      200.94 |           0.35 |
+|     26 | CVX      | energy              | NO_ACTION |         42.35 |  209.73 |    218.05 |  209.74 |      234.66 |           0.26 |
+|     27 | COP      | energy              | NO_ACTION |         41.91 |  136.24 |    142.94 |  136.39 |      156.06 |           0.32 |
+|     28 | AVAV     | aerospace_space     | NO_ACTION |         41.35 |  135.39 |    147.75 |  128.69 |      185.87 |           0.22 |
+|     29 | ORCL     | ai_software         | NO_ACTION |         38.77 |  120.04 |    126.13 |  114.84 |      148.71 |           0.25 |
+|     30 | MRNA     | biotech             | NO_ACTION |         36.3  |  250.86 |    282.78 |  245.74 |      356.87 |           0.39 |
+|     31 | TEM      | ai_software         | NO_ACTION |         35.28 |   66.57 |     73.28 |   65.17 |       89.51 |           0.34 |
+|     32 | HOOD     | financials_fintech  | DEFENSIVE |         45.32 |   76.64 |     76.44 |   72.68 |       83.95 |           0.84 |
+|     33 | MELI     | internet_consumer   | DEFENSIVE |         44.27 | 1529.8  |   1561.42 | 1483.75 |     1716.76 |           0.33 |
+|     34 | XOM      | energy              | DEFENSIVE |         41.79 |  160.16 |    166.2  |  159.57 |      179.44 |           0.35 |
+|     35 | GOOGL    | internet_consumer   | DEFENSIVE |         40.5  |  292.91 |    301.75 |  285.53 |      334.18 |           0.39 |
+|     36 | DDOG     | ai_software         | DEFENSIVE |         39.76 |  196.83 |    208.76 |  189.91 |      246.46 |           0.17 |
+|     37 | CCJ      | nuclear_power       | DEFENSIVE |         37.55 |   67.65 |     69.85 |   66.49 |       76.57 |           0.51 |
+|     38 | JPM      | financials_fintech  | DEFENSIVE |         36.18 |  311.5  |    330.24 |  317.58 |      355.55 |           0.25 |
+|     39 | MSFT     | ai_software         | DEFENSIVE |         36.09 |  466.63 |    500.97 |  474.09 |      554.72 |           0.27 |
+|     40 | FANG     | energy              | DEFENSIVE |         35.12 |  174.95 |    192.43 |  183.26 |      210.78 |           0.33 |
 
 ## Signal meaning
 
