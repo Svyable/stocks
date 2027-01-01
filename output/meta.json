@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T01:48:57.428348+00:00",
+  "generated_at": "2027-01-01T01:58:38.984657+00:00",
   "market": {
-    "regime": "NEUTRAL",
-    "score": 10.0,
-    "close": 736.27001953125,
-    "ema8": 730.4804864994444,
-    "ema21": 725.645714581738,
-    "ema50": 732.8921035626062
+    "regime": "DEFENSIVE",
+    "score": 0.0,
+    "close": 729.6099853515625,
+    "ema8": 730.2870417999151,
+    "ema21": 726.0061028335958,
+    "ema50": 732.7634490965512
   },
-  "ranked_count": 71,
+  "ranked_count": 70,
   "buy_candidate_count": 0,
-  "watch_count": 2
+  "watch_count": 0
 }
